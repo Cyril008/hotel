@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - Luxury Stay Hotel</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6f9;
+        }
+
+        nav {
+            background: #0a1f44;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 400px;
+        }
+
+        h1 {
+            color: #0a1f44;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #0a1f44;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffd700;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Luxury Stay Hotel</div>
+
+    <div class="nav-links">
+        <a href="/">Index</a>
+        <a href="/about/">About</a>
+        <a href="/booking/">Booking</a>
+        <a href="/login/">Login</a>
+        <a href="/register/">Register</a>
+    </div>
+</nav>
+
+
+<div class="container">
+    <h1>Create Account</h1>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <input type="password" name="confirm" placeholder="Confirm Password" required>
+        <button type="submit">Register</button>
+    </form>
+
+</div>
+
+</body>
+</html>
